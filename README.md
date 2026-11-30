@@ -5,7 +5,7 @@ Projeto Final da disciplina de Processamento de Imagens (2026/2).
 ## Equipe
 
 - Pedro Henrique Silva Melo (RA 2648059)
-- Danilo Frazon (RA 2649276)
+- Danilo AUGUSTO Martins Frazon (RA 2649276)
 
 ## Descrição da abordagem
 
