@@ -38,7 +38,7 @@ A matriz de confusão e o relatório por classe estão no notebook.
 
 ## Links
 
-- **Repositório (código e vídeo):** [colar o link do GitHub]
+- **Repositório (código e vídeo):** https://github.com/Pedro-Meloo/processamento-de-imagem
 - **Vídeo de apresentação (até 5 min):** https://youtu.be/8Na-JO60Fow
 - **Dataset (NEU Surface Defect Database, Kaggle):** https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database
 
